@@ -63,6 +63,8 @@ class DefaultFirebaseOptions {
     messagingSenderId: '11507572082',
     projectId: 'fir-test-fb470',
     storageBucket: 'fir-test-fb470.firebasestorage.app',
+    androidClientId: '11507572082-a9n2i6p9r42aeo9v956blljjb0g2fgt1.apps.googleusercontent.com',
+    iosClientId: '11507572082-488rcgjsbsmleu1nu57jdtu4kuu5g4sp.apps.googleusercontent.com',
     iosBundleId: 'com.example.newproject',
   );
 
@@ -72,6 +74,8 @@ class DefaultFirebaseOptions {
     messagingSenderId: '11507572082',
     projectId: 'fir-test-fb470',
     storageBucket: 'fir-test-fb470.firebasestorage.app',
+    androidClientId: '11507572082-a9n2i6p9r42aeo9v956blljjb0g2fgt1.apps.googleusercontent.com',
+    iosClientId: '11507572082-488rcgjsbsmleu1nu57jdtu4kuu5g4sp.apps.googleusercontent.com',
     iosBundleId: 'com.example.newproject',
   );
 
@@ -83,4 +87,5 @@ class DefaultFirebaseOptions {
     authDomain: 'fir-test-fb470.firebaseapp.com',
     storageBucket: 'fir-test-fb470.firebasestorage.app',
   );
+
 }
